@@ -11,6 +11,7 @@ import Catalog from './pages/Catalog'
 import Cart from './pages/Cart'
 import Login from './pages/Login'
 import Register from './pages/Register'
+import Perfil from './pages/Perfil'
 
 // Tipos
 type CartItem = {
@@ -98,7 +99,9 @@ export default function App() {
           />
           <Route path="/registro" element={<Register />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/perfil" element={<div className="section"><div className="container"><h1 className="section__title">Página de Perfil (En construcción)</h1></div></div>} />
+          <Route path="/perfil" element={<Perfil />} />
+         
+         
         </Routes>
         
         <Footer />

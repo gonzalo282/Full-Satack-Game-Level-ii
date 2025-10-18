@@ -34,7 +34,7 @@ export default function Register() {
     <main className="main">
       <section className="section">
         <div className="container">
-          <h1 className="section__title">Crea tu cuenta</h1>
+          <h1 className="section__title">🎮 Crea tu cuenta</h1>
 
           <div style={{ maxWidth: '500px', margin: '0 auto' }}>
             <form onSubmit={handleSubmit}>
@@ -43,7 +43,12 @@ export default function Register() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="nombre"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Nombre completo
                   </label>
@@ -58,9 +63,9 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="Juan Pérez"
@@ -70,7 +75,12 @@ export default function Register() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="email"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Email
                   </label>
@@ -85,14 +95,18 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="juan@duocuc.cl"
                   />
-                  <p className="muted" style={{ fontSize: '0.8rem', marginTop: '4px' }}>
+                  <p style={{ 
+                    fontSize: '0.8rem', 
+                    marginTop: '4px',
+                    color: '#cccccc'
+                  }}>
                     * Usa tu email de Duoc para obtener 20% de descuento
                   </p>
                 </div>
@@ -100,7 +114,12 @@ export default function Register() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="telefono"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Teléfono
                   </label>
@@ -114,9 +133,9 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="+56 9 1234 5678"
@@ -126,7 +145,12 @@ export default function Register() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="direccion"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Dirección
                   </label>
@@ -140,9 +164,9 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="Av. Providencia 1234, Santiago"
@@ -152,7 +176,12 @@ export default function Register() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="password"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Contraseña
                   </label>
@@ -167,9 +196,9 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="••••••••"
@@ -179,7 +208,12 @@ export default function Register() {
                 <div style={{ marginBottom: '24px' }}>
                   <label 
                     htmlFor="confirmPassword"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Confirmar contraseña
                   </label>
@@ -194,9 +228,9 @@ export default function Register() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="••••••••"
@@ -212,7 +246,7 @@ export default function Register() {
                 </button>
 
                 <div style={{ textAlign: 'center' }}>
-                  <p className="muted">
+                  <p style={{ color: '#cccccc' }}>
                     ¿Ya tienes cuenta? <Link to="/login" style={{ color: 'var(--accent-primary)' }}>Ingresa aquí</Link>
                   </p>
                 </div>

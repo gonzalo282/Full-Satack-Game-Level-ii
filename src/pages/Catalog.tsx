@@ -138,7 +138,7 @@ export default function Catalog({ onAddToCart }: CatalogProps) {
   return (
     <main className="main">
       <section className="section">
-        <h1 className="section__title">Catálogo</h1>
+        <h1 className="section__title">🎮 Catálogo</h1>
 
         <div className="filters" style={{ marginBottom: '12px' }}>
           <label htmlFor="sel-cat">Filtrar por categoría:</label>

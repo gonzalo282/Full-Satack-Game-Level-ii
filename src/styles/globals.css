@@ -4,9 +4,10 @@
 :root{
   --bg:#000;            /* color de fondo principal */
   --ink:#fff;           /* color de texto principal */
-  --ink-muted:#d3d3d3;  /* color de texto secundario */
+  --ink-muted:#ffffff;  /* color de texto secundario más visible */
   --accent-1:#1E90FF;   /* color de acento (botones primarios) */
   --accent-2:#39FF14;   /* color de acento 2 (botones "Agregar") */
+  --accent-primary:#39FF14; /* color primario gaming */
   --card:#0f0f10;       /* color de tarjetas */
   --ring:#39FF14;          /* color de bordes/sutiles líneas */
   --shadow:0 8px 24px rgba(0,0,0,.25); /* sombra estándar */
@@ -24,6 +25,14 @@ body{
   background:var(--bg);                /* fondo negro general */
   color:var(--ink);                    /* texto blanco */
   line-height:1.5;                     /* altura de línea cómoda */
+  display: flex;
+  justify-content: center;   /* Centra horizontalmente */
+  align-items: center;       /* Centra verticalmente (opcional) */
+  flex-direction: column;    /* Mantiene la estructura en columna */
+  min-height: 100vh;         /* Asegura que ocupe toda la pantalla */
+  margin: 0;                 /* Elimina márgenes por defecto */
+  background-color: #000;    /* Mantén tu fondo oscuro */
+
 }
 img{max-width:100%;display:block}      /* las imágenes no desbordan y se muestran como bloque */
 a{color:var(--ink);text-decoration:none}/* enlaces sin subrayado con color del texto */
@@ -134,7 +143,7 @@ a:focus,button:focus,input:focus,select:focus,textarea:focus{
 }
 .hero__content{
   position:relative;z-index:1;
-  max-width:600px;
+  max-width:700px;
   text-align: left;
 } /* por encima del overlay */
 .hero__title{
@@ -235,8 +244,8 @@ a:focus,button:focus,input:focus,select:focus,textarea:focus{
 }
 
 .filters select {
-  background: var(--bg-secondary);
-  color: var(--text-primary);
+  background: var(--card);
+  color: var(--ink);
   border: 2px solid var(--accent-primary);
   border-radius: var(--radius);
   padding: 8px 16px;
@@ -265,9 +274,9 @@ a:focus,button:focus,input:focus,select:focus,textarea:focus{
   box-shadow: 0 0 100px rgba(57, 255, 20, 0.6);
 }
 
-.product__title{margin:0 0 4px}
-.product__desc {margin:0 0 8px;color:var(--ink-muted)}
-.product__price{color:var(--ink-muted);margin:0 0 10px}
+.product__title{margin:0 0 4px;color:var(--ink)}
+.product__desc {margin:0 0 8px;color:#cccccc}
+.product__price{color:var(--accent-primary);margin:0 0 10px;font-weight:600}
 
 /* =======================================================
    Video responsivo

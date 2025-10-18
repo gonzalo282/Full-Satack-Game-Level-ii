@@ -15,7 +15,7 @@ export default function Login() {
     <main className="main">
       <section className="section">
         <div className="container">
-          <h1 className="section__title">Ingresa a tu Cuenta</h1>
+          <h1 className="section__title">🎮 Ingresa a tu Cuenta</h1>
 
           <div style={{ maxWidth: '400px', margin: '0 auto' }}>
             <form onSubmit={handleSubmit}>
@@ -23,7 +23,12 @@ export default function Login() {
                 <div style={{ marginBottom: '20px' }}>
                   <label 
                     htmlFor="email"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Email
                   </label>
@@ -37,9 +42,9 @@ export default function Login() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="tu@email.com"
@@ -49,7 +54,12 @@ export default function Login() {
                 <div style={{ marginBottom: '24px' }}>
                   <label 
                     htmlFor="password"
-                    style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}
+                    style={{ 
+                      display: 'block', 
+                      marginBottom: '8px', 
+                      fontWeight: '500',
+                      color: 'var(--accent-primary)'
+                    }}
                   >
                     Contraseña
                   </label>
@@ -63,9 +73,9 @@ export default function Login() {
                       width: '100%',
                       padding: '12px',
                       borderRadius: '8px',
-                      border: '1px solid var(--border-color)',
-                      background: 'var(--bg-secondary)',
-                      color: 'var(--text-primary)',
+                      border: '1px solid var(--ring)',
+                      background: 'var(--card)',
+                      color: 'var(--ink)',
                       fontSize: '1rem'
                     }}
                     placeholder="••••••••"
@@ -77,11 +87,14 @@ export default function Login() {
                   className="btn btn--primary"
                   style={{ width: '100%', marginBottom: '16px' }}
                 >
-                  Ingresar
+                  
+                  <Link to="/Perfil" className="btn btn--primary">
+               Ingresar
+              </Link>
                 </button>
 
                 <div style={{ textAlign: 'center' }}>
-                  <p className="muted">
+                  <p style={{ color: '#cccccc' }}>
                     ¿No tienes cuenta? <Link to="/registro" style={{ color: 'var(--accent-primary)' }}>Regístrate aquí</Link>
                   </p>
                 </div>

@@ -54,7 +54,7 @@ export default function Home({ onAddToCart }: HomeProps) {
       
       {/* DESTACADOS */}
       <section className="section destacados">
-        <h2 className="section__title">Destacados</h2>
+        <h2 className="section__title">🏆 Destacados</h2>
         <div className="grid grid--products" id="home-products">
           {featuredProducts.map(product => (
             <ProductCard
@@ -74,7 +74,7 @@ export default function Home({ onAddToCart }: HomeProps) {
 
       {/* VIDEO */}
       <section className="section video">
-        <h2 className="section__title">Último review</h2>
+        <h2 className="section__title">🎬 Último review</h2>
         <div className="video__frame">
           <video controls autoPlay muted loop playsInline>
             <source src="/images/trailer.mp4" type="video/mp4" />
